@@ -1,6 +1,8 @@
+![Full Stack Developer | Django & Next.js Specialist](https://scontent.fjsr8-2.fna.fbcdn.net/v/t39.30808-6/637525263_122273863250216399_2640113118564152139_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&ccb=1-7&_nc_sid=2a1932&_nc_ohc=s-aK67XzlhAQ7kNvwHOyTAB&_nc_oc=AdlnqICd7LiMnQdBjWDdnFuEcwtenCROKYLlAy6FY4vcNHA8tGkoHzZ7ZYTYOe9Cbnw&_nc_zt=23&_nc_ht=scontent.fjsr8-2.fna&_nc_gid=_v7uQ8B3LhiMngJuQs4pGA&oh=00_Afsl3rbMR83KHZsjh73gyjt7c1w4EMX25lBsndHmhVI7ig&oe=699ECD58)
+
 ### Hi there 👋, I'm Aslam Hossain – Full Stack Developer
 #### Full Stack Developer | Django & Next.js Specialist
-![Full Stack Developer | Django & Next.js Specialist](https://scontent.fjsr8-2.fna.fbcdn.net/v/t39.30808-6/637525263_122273863250216399_2640113118564152139_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&ccb=1-7&_nc_sid=2a1932&_nc_ohc=s-aK67XzlhAQ7kNvwHOyTAB&_nc_oc=AdlnqICd7LiMnQdBjWDdnFuEcwtenCROKYLlAy6FY4vcNHA8tGkoHzZ7ZYTYOe9Cbnw&_nc_zt=23&_nc_ht=scontent.fjsr8-2.fna&_nc_gid=_v7uQ8B3LhiMngJuQs4pGA&oh=00_Afsl3rbMR83KHZsjh73gyjt7c1w4EMX25lBsndHmhVI7ig&oe=699ECD58)
+
 
 ## 🚀 About Me
 
